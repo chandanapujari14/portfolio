@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chandana | Portfolio</title>
+
+<style>
+:root{
+    --primary:#6C63FF;
+    --dark:#111;
+    --light:#ffffff;
+    --gray:#f4f4f4;
+}
+
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:var(--gray);
+    color:#333;
+    scroll-behavior:smooth;
+    transition:0.3s;
+}
+
+.dark-mode{
+    background:var(--dark);
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:white;
+    position:sticky;
+    top:0;
+}
+
+.dark-mode header{
+    background:#1a1a1a;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.dark-mode nav a{
+    color:white;
+}
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero span{
+    color:var(--primary);
+}
+
+.btn{
+    padding:10px 20px;
+    background:var(--primary);
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    margin:20px 0;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dark-mode .card{
+    background:#1f1f1f;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:var(--primary);
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+}
+
+@media(max-width:768px){
+    header{
+        flex-direction:column;
+    }
+    .skills{
+        justify-content:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Chandana</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="btn" onclick="toggleMode()">🌙</button>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hello, I'm <span>Chandana</span></h1>
+    <p>CSE Student | Aspiring Software Developer</p>
+    <a href="resume.pdf" download>
+        <button class="btn">Download Resume</button>
+    </a>
+</div>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>I am a Computer Science Engineering student passionate about web development, problem solving and building real-world software projects.</p>
+    </div>A
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">SQL</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Student Book Exchange Website</h3>
+        <p>A platform where students can buy, sell or exchange used books.</p>
+    </div>
+
+    <div class="card">
+        <h3>Blood Donor Management System</h3>
+        <p>A real-time donor search system based on blood group and location.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: yourmail@gmail.com</p>
+        <button class="btn" onclick="showMsg()">Say Hello 👋</button>
+        <p id="msg"></p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Chandana | All Rights Reserved
+</footer>
+
+<script>
+function toggleMode(){
+    document.body.classList.toggle("dark-mode");
+}
+
+function showMsg(){
+    document.getElementById("msg").innerHTML = 
+    "Thank you for visiting my portfolio!";
+}
+</script>
+
+</body>
+</html>
